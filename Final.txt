@@ -1,0 +1,3 @@
+bastion ip (public) : 54.82.3.56
+bastion ip (private) : 172.16.8.22
+private ip : 172.16.10.142
